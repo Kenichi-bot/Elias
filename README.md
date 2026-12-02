@@ -1,6 +1,6 @@
 # Elias
 
-Third-year Computer Science student passionate about backend development and solving complex problems through code.
+Fourth-year Computer Science student passionate about backend development and solving complex problems through code.
 
 🎓 Currently studying Computer Science  
 💻 Focused on backend technologies: Node.js, Python, databases & APIs  
