@@ -56,7 +56,7 @@
 
 ### ⚙️ Core Game Dev & Technical Skills
 
-* **Languages:** TypeScript, JavaScript (ES6+), C# / C++ *(add if applicable)*, SQL
+* **Languages:** TypeScript, JavaScript (ES6+), C# / C++, Java, SQL
 * **Game Architecture:** Finite State Machines (FSM / eFSM), Custom Game Loops, Entity/Component Patterns, Event-Driven Systems
 * **Multiplayer & Backend:** Client-Server Sync, Real-Time State Replication, Supabase, Node.js, AWS (S3)
 * **Tools:** Git / GitHub Workflows, Figma (UI/UX & HUD Prototyping), Linux
