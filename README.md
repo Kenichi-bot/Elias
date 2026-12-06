@@ -8,16 +8,18 @@ I design clean, user-friendly interfaces and build reliable backend systems.
 ### What I Work With
 - **Frontend & Design:** HTML, CSS, JavaScript, TypeScript, Vite, Figma
 - **Backend & Database:** Node.js, PostgreSQL, Supabase, AWS
-- **Tools:** Git, GitHub
+- **Tools:** Git, GitHub, Unity
 
 ---
 
 ### Featured Projects
-- **[Project Name](LINK)** — Responsive web application built with TypeScript and Vite, focused on clean UI/UX.
-- **[Project Name](LINK)** — Full-stack real-time application powered by Node.js and Supabase.
+- **[Cascadew](https://cascade-aurelius.vercel.app/)** — A real-time multi-user web application built with TypeScript, Node.js, and Supabase, featuring a deterministic state machine (eFSM) and custom event-queuing logic for low-latency synchronization.
+- **[Just For You]()** — .
 
 ---
 
 ### Connect
-- [LinkedIn](YOUR_LINKEDIN_LINK)
-- [Email](mailto:YOUR_EMAIL)
+- [Linkedin]
+- [Indeed](https://profile.indeed.com/?hl=en_PH&co=PH&from=gnav-homepage)
+- [Email](mailto:kenichilei.calica15@gmail.com)
+  
